@@ -1,4 +1,4 @@
-# Python Data Structures – Conceptual Explanation
+# Python Data Structures 
 
 ## Introduction
 Python data structures are ways of storing and organizing data so that it can be used efficiently. They help programmers manage large amounts of information in a structured form. Python provides built-in data structures that are simple to use and highly flexible.
