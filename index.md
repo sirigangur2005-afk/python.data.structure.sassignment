@@ -1,5 +1,3 @@
-title: Python Data Structures
-
 # Python Data Structures 
 
 ## Introduction
